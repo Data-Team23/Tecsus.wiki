@@ -40,7 +40,7 @@ Comando:
 
 * Criação de Commit: Criar um commit com uma mensagem clara e descritiva, utilizando a normalização do Commitizen.
 Comando:
-`git commit`
+`npm run commit`
 
 ![image](https://github.com/Data-Team23/Tecsus/assets/143366830/9f264ba0-43e9-47c3-9d67-a2ce3fe189f8)
 
@@ -60,10 +60,9 @@ Comando:
 
 ## Padronização de Commits
 
-* Instalação e Configuração dos Módulos: Instalar e configurar os módulos Commitizen, ESLint e Husky em ambos os ambientes de desenvolvimento.
+* Instalação e Configuração dos Módulos: Instalar e configurar os módulos Commitizen e Husky em ambos os ambientes de desenvolvimento.
 Comandos:
 `npm install commitizen -D`
-`npm install eslint -D`
 `npm install husky -D`
 `npx husky install`
 
@@ -71,11 +70,9 @@ Comandos:
 Comando:
 `npx commitizen init cz-conventional-changelog --save-dev --save-exact`
 
-* Configuração do ESLint: Configurar o ESLint conforme os padrões do projeto. Criar ou ajustar o arquivo .eslintrc.json conforme necessário.
-
-* Configuração do Husky: Configurar Husky para executar a verificação de estilo (Lint) durante o pré-commit.
+* Configuração do Husky: Configurar Husky para executar a verificação de commit durante o pré-commit.
 Comando:
-`npx husky add .husky/pre-commit "npm run lint"`
+`npx husky add .husky/pre-commit "npm run commit"`
 
 * Integração do Husky com Commitizen: Se a verificação de estilo for aprovada, o Husky permitirá prosseguir para a etapa de commit definida pelo Commitizen.
 
