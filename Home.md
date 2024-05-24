@@ -22,16 +22,18 @@ Não é o ideal, uma das premissas da documentação é a Facilidade de acesso. 
 
 ## Estrutura geral do documento
 
-# Título da funcionalidade ou task do Devops desenvolvida
-![Link do YouTrack]( ... )
-## Versão do software
+### Título da funcionalidade ou task do Devops desenvolvida
+[YouTrack](https://alan.youtrack.cloud/agiles/160-2/current)
+#### Versão do software
 
 <details>
+
 * Estudos: Nesse tópico deve-se descrever de forma breve o que foi estudado e se possível apontar os links das fontes de pesquisa que utilizou.
 
-*Desenvolvimento: Nesse tópico deve-se descrever de forma breve o que você fez e caso necessário fornecer exemplos (trechos de código, tabelas).
+* Desenvolvimento: Nesse tópico deve-se descrever de forma breve o que você fez e caso necessário fornecer exemplos (trechos de código, tabelas).
 
-*Minhas maiores dificuldades: Descreva de forma breve (uma ou duas linhas) quais foram suas dificuldades ou se não houve nenhuma.
+* Minhas maiores dificuldades: Descreva de forma breve (uma ou duas linhas) quais foram suas dificuldades ou se não houve nenhuma.
 
-*Quantas pessoas foram necessárias para finalizar: Aqui siga a mesma ideia do tópico acima. Se foi necessário ajuda de outro colega, escreva quem da equipe o ajudou e em qual parte.
+* Quantas pessoas foram necessárias para finalizar: Aqui siga a mesma ideia do tópico acima. Se foi necessário ajuda de outro colega, escreva quem da equipe o ajudou e em qual parte.
+
 </details>
