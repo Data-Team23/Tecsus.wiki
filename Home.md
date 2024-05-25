@@ -10,7 +10,11 @@ Cuidado com os erros de português. Caso seja necessário, cole seu texto no wor
 
 ### Como editar o documento
 
-![HomeData-Team23_TecsusWiki-GoogleChrome2024-05-2421-28-23-Copia-ezgif com-video-to-gif-converter](https://github.com/Data-Team23/Tecsus/assets/101938881/e27927ef-fe84-43c2-ba41-d60aaf928b13)
+![HomeData-Team23_TecsusWiki-GoogleChrome2024-05-2421-28-23-Copia-ezgif com-video-to-gif-converter (1)](https://github.com/Data-Team23/Tecsus/assets/101938881/70f9d93d-d865-4131-9ad5-e51079007ea9)
+
+
+![HomeData-Team23_TecsusWiki-GoogleChrome2024-05-2421-28-23-Copia-ezgif com-video-to-gif-converter (4)](https://github.com/Data-Team23/Tecsus/assets/101938881/2b598b83-6c8f-42c5-a101-f590e128c9ec)
+
 
 ### Onde devo inserir meu documento
 
