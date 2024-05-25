@@ -37,3 +37,6 @@ Não é o ideal, uma das premissas da documentação é a Facilidade de acesso. 
 * Quantas pessoas foram necessárias para finalizar: Aqui siga a mesma ideia do tópico acima. Se foi necessário ajuda de outro colega, escreva quem da equipe o ajudou e em qual parte.
 
 </details>
+
+
+INSERIR O QUE NECESSITA 
