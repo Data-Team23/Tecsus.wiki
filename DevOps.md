@@ -139,6 +139,16 @@ Essa página será dedicada à escrita da documentação da parte de DevOps.
 
 <details>
 
+* **Estudos**:Para compreender e aplicar o tópico sobre Controle de Versionamento, é importante estudar os seguintes conceitos e práticas:
+Git: Entender o funcionamento básico do sistema de controle de versão Git, incluindo comandos essenciais para criar, gerenciar e colaborar em repositórios de código.
+Git Flow: Conhecer o modelo de branching Git Flow, que define uma estrutura de branches para gerenciar o fluxo de trabalho em um projeto Git, incluindo as branches principais (main e development) e branches de feature.
+Branches: Compreender o propósito de cada tipo de branch (main, development e feature) e como utilizar corretamente cada uma delas para desenvolver e integrar novas funcionalidades.
+Workflow de Desenvolvimento: Seguir um workflow de desenvolvimento padrão, que inclui passos como atualização do branch local, criação de novos branches de feature, implementação de mudanças, commits, verificação de mudanças, envio de commits para o repositório remoto e integração de branches.
+Padronização de Commits: Utilizar padrões de mensagens de commit, como o padrão Conventional Commits, para garantir consistência e clareza nas mensagens de commit. Além disso, configurar ferramentas como Commitizen e Husky para facilitar o processo de criação de commits padronizados.
+Revisão de Código e Testes: Estabelecer práticas de revisão de código e realização de testes de integração antes da mesclagem de branches, garantindo a qualidade e integridade do código.
+Integração Contínua: Entender como a integração contínua (CI) pode ser integrada ao processo de controle de versionamento para automatizar tarefas como testes automatizados e validação de código.
+
+* **Desenvolvimento**: A seguir está o passo a passo de como foi desenvolvido
 **Controle de Versionamento e Fluxo de Trabalho para Desenvolvimento**
 Este documento estabelece as diretrizes e procedimentos a serem seguidos pelo time de desenvolvimento durante o controle de versionamento e fluxo de trabalho. Seguir essas práticas contribuirá para uma colaboração eficiente, garantindo a integridade do código e facilitando a manutenção do projeto.
 
@@ -214,13 +224,28 @@ Comando:
 Essa coluna servirá para a identificação com o requisito que foi definido junto ao cliente.
 
 ![image](https://github.com/Data-Team23/Tecsus/assets/143366830/bb3f51d4-9be4-436c-95dd-430e8e5ea3a5)
-</details>
 
+
+* **Minhas dificuldades** : A principal dificuldade foi o alinhamento entre os processos posteriores e fazer com que todos sigam o padrão pré-definido
+
+
+* **Quantas pessoas foram necessárias para finaliza**: Apenas uma.
+</details>
 ----------------
 
 ### Cenários de Testes Unitários
 
 <details>
+
+* **Estudos:** No back-end Django, o Pytest é a ferramenta de teste unitário escolhida. Para utilizá-lo, é necessário entender como instalar e configurar o Pytest no ambiente de desenvolvimento do projeto Django. Além disso, é fundamental aprender a escrever testes unitários eficazes para os diferentes componentes do aplicativo, como models, views e serializers. Isso envolve entender como simular comportamentos específicos usando mocks, como testar requisições HTTP e como verificar se o comportamento esperado está ocorrendo.
+
+No front-end Vue.js, a combinação de Vue Test Utils e Jest é utilizada para testes unitários. É importante aprender como instalar e configurar o Jest em um projeto Vue.js, além de entender como utilizar o Vue Test Utils para montar e testar componentes Vue.js. Isso inclui testar interações do usuário, manipulação do DOM e requisições assíncronas. Também é necessário compreender como estruturar os arquivos de teste, incluindo a organização em pastas e a criação de arquivos com extensão .spec.js.
+
+O Test-Driven Development (TDD) é uma abordagem fundamental para desenvolvimento de software que é aplicável tanto no back-end quanto no front-end. Com TDD, os testes unitários são escritos antes da implementação do código, o que ajuda a garantir que o código produzido atenda aos requisitos especificados. Isso requer uma compreensão dos princípios do TDD, incluindo o ciclo de desenvolvimento de teste, falha, passagem e refatoração.
+
+Além disso, a configuração de rotas para desenvolvimento de testes no front-end Vue.js é uma consideração importante. Isso envolve organizar os testes unitários em uma estrutura de pastas adequada, criar arquivos de teste com extensão .spec.js e configurar scripts de teste no arquivo package.json. Com essa configuração adequada, os testes unitários podem ser executados de forma eficiente durante o desenvolvimento.
+
+* **Desenvolvimento:** A seguir está o passo a passo para o desenvolvimento dos testes
 
 Este documento descreve os cenários de testes unitários para o desenvolvimento de um sistema que envolve uma aplicação back-end em Django e uma aplicação front-end em Vue.js. Serão utilizadas as ferramentas Pytest para testes no back-end e Vue Test Utils em conjunto com Jest para testes no front-end.
 
@@ -480,4 +505,9 @@ Proteção da Branch de Desenvolvimento:
 Garanta que todos os testes passem antes de permitir o merge de um PR (Pré-commit).
 Revisão de Código e Testes:
 Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro desenvolvedor revise e aprove o código antes do merge.
+
+* **Minhas dificuldades** : A principal dificuldade foi o alinhamento entre os processos posteriores e fazer com que todos sigam o padrão pré-definido
+
+
+* **Quantas pessoas foram necessárias para finaliza**: Apenas uma.
 </details>
