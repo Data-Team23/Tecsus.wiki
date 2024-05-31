@@ -135,7 +135,7 @@ Essa página será dedicada à escrita da documentação da parte de DevOps.
 
 ----------------
 
-## Controle de Versionamento
+### Controle de Versionamento
 
 <details>
 
@@ -216,4 +216,268 @@ Essa coluna servirá para a identificação com o requisito que foi definido jun
 ![image](https://github.com/Data-Team23/Tecsus/assets/143366830/bb3f51d4-9be4-436c-95dd-430e8e5ea3a5)
 </details>
 
+----------------
 
+### Cenários de Testes Unitários
+
+<details>
+
+Este documento descreve os cenários de testes unitários para o desenvolvimento de um sistema que envolve uma aplicação back-end em Django e uma aplicação front-end em Vue.js. Serão utilizadas as ferramentas Pytest para testes no back-end e Vue Test Utils em conjunto com Jest para testes no front-end.
+
+---
+
+## Back-End (Django)
+
+### 1. Upload CSV
+
+#### Teste de sucesso do upload de arquivo CSV:
+- Verificar se o endpoint de upload de arquivo está acessível.
+- Simular o envio de um arquivo CSV válido.
+- Verificar se o status de resposta é 200 (OK).
+- Verificar se o arquivo é salvo corretamente no servidor.
+
+#### Teste de tratamento de dados CSV:
+- Simular o envio de um arquivo CSV com dados conhecidos.
+- Verificar se os dados são tratados corretamente antes de serem salvos no banco de dados.
+- Verificar se os dados tratados são compatíveis com o formato esperado.
+
+#### Teste de salvamento na tabela correta:
+- Verificar se os dados tratados são salvos na tabela correta do banco de dados.
+- Consultar o banco de dados para garantir que os dados foram salvos corretamente.
+
+### 2. Lógica da média trimestral e mensal
+
+#### Teste de cálculo da média mensal e trimestral:
+- Simular a entrada de dados para um cliente específico.
+- Verificar se os cálculos de média mensal e trimestral estão corretos.
+
+#### Teste de comparação de médias:
+- Simular diferentes cenários onde a média mensal ultrapassa ou não a média trimestral.
+- Verificar se a comparação entre médias é feita corretamente.
+
+### 3. Registro dos alertas
+
+#### Teste de registro de alerta de água:
+- Simular uma situação em que a média mensal de água ultrapassa a média trimestral.
+- Verificar se um alerta é registrado na tabela correta (alertaAgua).
+
+#### Teste de registro de alerta de energia:
+- Simular uma situação em que a média mensal de energia ultrapassa a média trimestral.
+- Verificar se um alerta é registrado na tabela correta (alertaEnergia).
+
+### 4. Envio de e-mail
+
+#### Teste de envio de e-mail de alerta:
+- Simular o registro de um alerta que exige o envio de e-mail.
+- Verificar se o e-mail é enviado corretamente.
+
+---
+
+## Front-End (Vue.js)
+
+### 1. Tela de Upload CSV
+
+#### Teste de upload de arquivo CSV:
+- Simular a seleção de um arquivo CSV na interface.
+- Verificar se o arquivo é enviado corretamente para o back-end.
+
+### 2. Tela de Exibição de Alertas
+
+#### Teste de exibição de alertas de água:
+- Simular a exibição da tela de alertas de água.
+- Verificar se os alertas de água registrados são exibidos corretamente na tela.
+
+#### Teste de exibição de alertas de energia:
+- Simular a exibição da tela de alertas de energia.
+- Verificar se os alertas de energia registrados são exibidos corretamente na tela.
+
+---
+
+## Ferramentas Utilizadas
+
+- **Back-End:**
+  - Pytest: Ferramenta de teste unitário para Python.
+
+- **Front-End:**
+  - Vue Test Utils: Biblioteca oficial para testes de unidades Vue.js.
+  - Jest: Framework de teste para JavaScript, comumente usado em conjunto com Vue.js. Oferece suporte a testes de unidades, integração e snapshots.
+
+---
+
+## Configuração de Rotas para Desenvolvimento
+
+### Front-End (Vue.js):
+
+Para configurar uma rota para desenvolvimento de testes no front-end Vue.js, siga os passos abaixo:
+
+#### Estrutura de Pastas:
+- Organize seus testes unitários em uma pasta dedicada: `Tecsus-frontend\app-web\tests\unit`.
+- Todos os testes unitários devem ser colocados dentro da pasta `unit`.
+- Crie arquivos com a extensão `.spec.js` para os testes unitários.
+
+#### Configuração de Arquivos de Teste:
+- Dentro da pasta `unit`, crie um arquivo `.spec.js` para cada componente, módulo ou funcionalidade que você deseja testar.
+- Nomeie os arquivos de teste de forma descritiva, por exemplo, `meuComponente.spec.js`.
+
+#### Execução de Testes:
+- Para executar os testes unitários, utilize o comando `npm run test`.
+- Você também pode usar `npm run test nomeDoArquivo.spec.js` para executar testes específicos.
+
+### Back-End (Django):
+
+Para configurar uma rota para desenvolvimento no back-end Django, siga os passos abaixo:
+
+#### Estrutura de Pastas:
+- Dentro de cada aplicativo Django (por exemplo, energia, agua, alerta), crie uma pasta chamada `tests`.
+- Todos os testes unitários devem ser colocados dentro da pasta `tests`.
+- Nomeie os arquivos de teste seguindo o padrão `funcionalidade_test.py`.
+
+#### Configuração de Arquivos de Teste:
+- Dentro da pasta `tests` de cada aplicativo, crie arquivos de teste Python seguindo o padrão `funcionalidade_test.py`.
+- Organize os testes dentro desses arquivos de acordo com as funcionalidades que estão sendo testadas.
+
+#### Execução de Testes:
+- Para executar os testes unitários do Django, utilize a ferramenta Pytest.
+- Execute o comando `pytest` no terminal na raiz do projeto Django para rodar todos os testes unitários ou execute o arquivo `pytest.bat`.
+- Você também pode usar `pytest nomeDoArquivo_test.py` para executar testes específicos.
+
+---
+
+## Exemplos de Implementação de Testes
+
+### Front-End
+
+#### Upload.spec.js:
+
+`import { mount } from '@vue/test-utils';`
+`import Upload from '@/views/Upload.vue';`
+
+`// Teste simples criado para o component Upload.vue`
+`// Teste para exemplo`
+`describe('Upload', () => {`
+  
+  `// Verifica se o componente é montado corretamente;`
+  `it('renderiza corretamente', () => {`
+    `const wrapper = mount(Upload);`
+    `expect(wrapper.exists()).toBe(true);`
+  `});`
+
+  `// Verifica se a função 'clearData' funciona corretamente. `
+  `// clearData: função criada para apagar valores selecionados de tipo de conta, tipo de documento e caminho do documento inputado;`
+  `it('clears data when clearData method is called', async () => {`
+    `const wrapper = mount(Upload);`
+    
+    `// Simulando valores para as três variaveis; fileInputValue: caminho arquivo csv; countTypeValue: tipo de conta; `
+    `// documentTypevalue: tipo de documento;`
+    `wrapper.vm.fileInputValue = 'fake file';`
+    `wrapper.vm.countTypeValue = 'agua';`
+    `wrapper.vm.documentTypeValue = 'contrato';`
+
+    `// Chamando a função a partir do componente montado 'wrapper';`
+    `await wrapper.vm.clearData();`
+
+    `// Verificação se a função apagou os dados;`
+    `// explicação da sintaxe: espero que a variavel fileInputValue do componente montado seja igual a null;`
+    `expect(wrapper.vm.fileInputValue).toBe(null);`
+    `expect(wrapper.vm.countTypeValue).toBe(null);`
+    `expect(wrapper.vm.documentTypeValue).toBe(null);`
+  `});`
+
+`});`
+
+![image](https://github.com/Data-Team23/Tecsus/assets/102003274/18cff8e8-e508-446b-b4ae-8456899081db)
+
+## Back-End
+
+### agua/tests/test_models.py:
+
+## Teste de exemplo para o models do app agua;
+`import pytest`
+`from decimal import Decimal`
+`from datetime import date`
+`from agua.models import FornecedorAgua, Endereco, ClienteContrato, FatoContratoAgua`
+
+`## pytest.mark.django_db = marcação indicando que o teste precisa de acesso ao banco de dados;`
+`## Simulando valores para adicionar na tabela Fornecedor;`
+`@pytest.mark.django_db`
+`def test_fornecedor_agua_creation():`
+    `fornecedor = FornecedorAgua.objects.create(`
+        `fornecedor="Companhia de Água",`
+        `cod_companhia="123456",`
+        `planta="Planta A",`
+        `codigo_de_ligacao_rgi="RGI12345"`
+    `)`
+    `assert fornecedor.id_fornecedor_agua is not None`
+    `assert fornecedor.fornecedor == "Companhia de Água"`
+
+`## Simulação dados para adicionar na tabela endereco;`
+`@pytest.mark.django_db`
+`def test_endereco_creation():`
+    `endereco = Endereco.objects.create(`
+        `endereco_instalacao="Rua A, 123",`
+        `cidade="Cidade X"`
+    `)`
+    `assert endereco.id_endereco is not None`
+    `assert endereco.endereco_instalacao == "Rua A, 123"`
+
+`## Simulando dados para adicionar na tabela cliente;`
+`@pytest.mark.django_db`
+`def test_cliente_contrato_creation():`
+    `cliente = ClienteContrato.objects.create(`
+        `nome_contrato="Contrato A",`
+        `email="cliente@example.com",`
+        `ativo="Sim",`
+        `numero_contrato=1234567890,`
+        `numero_cliente=9876543210,`
+        `codigo_de_ligacao_rgi="RGI12345"`
+    `)`
+    `assert cliente.numero_contrato == 1234567890`
+    `assert cliente.email == "cliente@example.com"`
+
+`## Simulando dados para adicionar na tabela fato contrato agua;`
+`@pytest.mark.django_db`
+`def test_fato_contrato_agua_creation():`
+    `endereco = Endereco.objects.create(`
+        `endereco_instalacao="Rua A, 123",`
+        `cidade="Cidade X"`
+    `)`
+    `cliente = ClienteContrato.objects.create(`
+        `nome_contrato="Contrato A",`
+        `email="cliente@example.com",`
+        `ativo="Sim",`
+        `numero_contrato=1234567890,`
+        `numero_cliente=9876543210,`
+        `codigo_de_ligacao_rgi="RGI12345"`
+    `)`
+    `fato_contrato = FatoContratoAgua.objects.create(`
+        `codigo_de_ligacao_rgi=cliente,`
+        `id_endereco=endereco,`
+        `consumo_agua_m3=Decimal('100.50'),`
+        `consumo_esgoto_m3=Decimal('75.25'),`
+        `vlr_agua=Decimal('150.`
+
+
+
+![image](https://github.com/Data-Team23/Tecsus/assets/102003274/7704f193-3556-4ffd-b933-7555155f903d)
+
+
+### Evitando Erros de Merge na Branch de Desenvolvimento
+Para evitar que merges para a branch de desenvolvimento (dev) quebrem a aplicação, siga estas práticas:
+
+### Implementação de Test-Driven Development (TDD):
+
+Escreva testes de unidade antes de desenvolver novas funcionalidades.
+Ao final de uma implementação de feature, atualize a branch de feature com os dados da branch de dev.
+git checkout dev
+git fetch --all
+git pull origin dev
+git checkout <branch_feature>
+git merge dev
+git push
+
+Garanta que todos os testes estejam passando antes de fazer um commit.
+Proteção da Branch de Desenvolvimento:
+Garanta que todos os testes passem antes de permitir o merge de um PR (Pré-commit).
+Revisão de Código e Testes:
+Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro desenvolvedor revise e aprove o código antes do merge.
+</details>
