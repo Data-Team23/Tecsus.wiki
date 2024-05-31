@@ -387,11 +387,11 @@ Para configurar uma rota para desenvolvimento no back-end Django, siga os passos
 
 ![image](https://github.com/Data-Team23/Tecsus/assets/102003274/18cff8e8-e508-446b-b4ae-8456899081db)
 
-## Back-End
+**Back-End**
 
-### agua/tests/test_models.py:
+**agua/tests/test_models.py:**
 
-## Teste de exemplo para o models do app agua;
+**Teste de exemplo para o models do app agua;**
 `import pytest`
 `from decimal import Decimal`
 `from datetime import date`
