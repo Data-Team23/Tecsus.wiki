@@ -511,7 +511,9 @@ Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro
 
 * **Quantas pessoas foram necessárias para finaliza**: Apenas uma.
 </details>
+
 ----------------
+
 ### Garantia da Qualidade de Software
 
 
