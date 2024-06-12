@@ -511,3 +511,80 @@ Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro
 
 * **Quantas pessoas foram necessárias para finaliza**: Apenas uma.
 </details>
+----------------
+### Garantia da Qualidade de Software
+
+
+<details>
+<summary>Detalhes</summary>
+
+
+* **Estudos**: Para a aplicação estudamos os conceitos de Garantia de Qualidade de Software, e buscando o plano como aplicar em nosso projeto, em paralelo utilizamos como base o artigo sobre Continuous Integration do Martin Fowler.<br>
+Referência Bibiliografica. [Continuous Integration from Martin Fowler](https://martinfowler.com/articles/continuousIntegration.html).
+
+
+* **Desenvolvimento**: Os processos de garantia de qualidade incluem tanto atividades técnicas, como testes automatizados e verificação de código, quanto atividades gerenciais, como planejamento e monitoramento, com o objetivo de garantir que o software seja desenvolvido de acordo com os requisitos especificados e atenda às necessidades dos usuários. Se inicia desde o início do software até o produto final. Com isso, foi estipulado um plano que tem como objetivo garantir a qualidade do nosso produto, tendo um impacto significativo no produto final para nosso cliente. Nesse plano temos um fluxo processual a ser seguido pelo time como um todo, envolvendo desde o Product Owner(PO) até o Desenvolvedor.
+
+
+-----------
+**Métricas de Qualidade:** Foram definidas algumas métricas de Garantia de Qualidade de Software. São elas:
+
+__Cobertura de Código:__ No [Cenário de Teste unitário](https://github.com/Data-Team23/Tecsus/wiki/DevOps#cen%C3%A1rios-de-testes-unit%C3%A1rios) temos a possibilidade de cobrir o código através deste recurso de teste unitário, mais conhecido como o coverage. Trazendo as metricas em % do quanto o código está coberto.
+
+__Cobertura de Ramo (Branch):__ No [Cenário de Teste unitário](https://github.com/Data-Team23/Tecsus/wiki/DevOps#cen%C3%A1rios-de-testes-unit%C3%A1rios) , além do rastremento da branch que está conectado com o [Controle de Versionamento](https://github.com/Data-Team23/Tecsus/wiki/DevOps#controle-de-versionamento), está diretamente ligado com os requistos a serem cumpridos conforme definido no Backlog.
+
+
+-----------
+
+
+Segue abaixo a descrição detalhada da implementação da Garantia da Qualidade de Software.
+
+ **Garantia da execução dos Requisitos do Backlog:** Nessa etapa o Product Owner, responsável por definir os requisitos do produto de acordo com as necessidades do cliente, acompanha o cumprimento de todas as tasks. Para isso, foi implementado um controle de versionamento que assegura que as tasks relacionadas aos requisitos do Product Backlog estão sendo executadas adequadamente, utilizando rastreamento de branches. Esse procedimento envolve a criação de branches específicas para cada task ou conjunto de tasks, permitindo um rastreamento detalhado das alterações e facilitando a integração contínua. Dessa forma, garante-se que o produto final atenda a todos os requisitos especificados no Product Backlog, mantendo a integridade e a consistência do desenvolvimento.
+
+ Para saber mais detalhadamente, acesse: [Controle de Versionamento](https://github.com/Data-Team23/Tecsus/wiki/DevOps#controle-de-versionamento)
+
+ _Responsável_ : Product Owner e Desenvolvedores
+
+
+ ----------------------
+
+
+ **Garantia da Integração Contínua e Testes:**  Nessa etapa o processo de testes é conduzido pelo Analista de Teste e pelos Desenvolvedores. São realizados testes de funcionalidades por meio de Testes de Integração e o Build do Projeto. Os Testes de Integração garantem que os diferentes módulos do sistema interagem conforme o esperado, e por fim a Integração Contínua que automatiza o processo de build, garantindo que o código mais recente pode ser compilado e construído sem erros. Esses procedimentos asseguram que as funcionalidades estão se comportando conforme o esperado, identificando e corrigindo potenciais falhas precocemente no ciclo de desenvolvimento.
+
+
+
+ Para saber mais detalhadamente sobre CI, acesse: [Integração Contínua](https://github.com/Data-Team23/Tecsus/wiki/DevOps#integra%C3%A7%C3%A3o-cont%C3%ADnua)
+ 
+ Para saber mais detalhadamente sobre Teste de Integração, acesse: [Teste de Integração] *(link ainda não disponivel)*
+ 
+
+
+ _Responsável Testes de Integração e Integração Contínua_ : Analista de Teste
+
+ ----------------------
+
+ **Garantia de Boas Práticas de Programação:** Nessa etapa, a verificação do código é conduzida pelos Desenvolvedores. São realizados testes no pré-commit, e são executados testes que verificam o funcionamento correto de componentes individuais, que incluem a identificação de erros de formatação e a detecção de vulnerabilidades no código. Esses testes são executados no momento do commit e, em caso de falha, bloqueiam o pull request. Esse procedimento assegura que nosso código fonte permaneça limpo e seguro, minimizando a introdução de bugs e vulnerabilidades no repositório principal. Temos os Testes Unitários para sanar esse ocorrido
+
+ Para saber mais detalhadamente sobre Teste Unitário, acesse: [Cenário de Teste unitário](https://github.com/Data-Team23/Tecsus/wiki/DevOps#cen%C3%A1rios-de-testes-unit%C3%A1rios)
+
+ _Responsável Testes Unitários_ : Desenvolvedores<br>
+
+
+----------------------
+
+ **Garantia da Estratégias de Comunicação e Conformidade:** Nessa etapa, envolve-se todo o time, com ênfase na comunicação ativa entre todos os membros. Isso garante que as expectativas estejam alinhadas e que o plano de garantia de qualidade seja cumprido por todas as partes. Além disso, é fundamental manter a documentação acessível para todos, especialmente para novos integrantes do time, assegurando que o processo seja claro e que possíveis dúvidas possam ser resolvidas rapidamente.
+
+
+  _Responsável_ :Todos<br>
+
+-------
+
+__Minhas dificuldades :__ A principal dificuldade foi o alinhamento entre os processos posteriores e fazer com que todos sigam o padrão pré-definido
+
+__Quantas pessoas foram necessárias para finalizar:__ Apenas uma.
+
+</details>
+
+
+
+
