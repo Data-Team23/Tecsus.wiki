@@ -37,6 +37,13 @@ Essa página será dedicada à escrita da documentação da parte de DevOps, ou 
 
 Principais editores: Todos.
 
+#### Produto
+
+Essa página será dedicada à escrita da documentação da parte Produto. É a única página que não segue a estrutura criada abaixo, pois como é apenas uma documentação de produto não faz sentido separarmos em tasks. 
+
+Principais editores: Product Owner. 
+
+
 
 ## Perguntas frequentes
 
