@@ -604,13 +604,13 @@ __Quantas pessoas foram necessárias para finalizar:__ Apenas uma.
 
 * **Estudos**: Para implementação dos testes de integração, foi necessário estudar como funciona os testes automatizados utilizando a ferramenta Cypress e como deveria ser criado o fluxo dos testes com base na demanda do projeto e a organização da equipe. Referências utilizadas: [Site de apoio - Teste de Integração](https://www.objective.com.br/insights/teste-de-integracao/).
 
-* **Desenvolvimento**: Foi elaborado uma documentação que visa demonstrar e implementar casos de teste de integração para o projeto desenvolvido. Será apresentado como deve ser feito a configuração da ferramenta escolhida, para que o Analista de Testes possa de maneira fácil e rápido configurar e implementar seus testes de integração. O principal objetivo do teste é identificar possíveis problemas que podem acontecer quando partes separadas do projeto se juntam. Isso ajuda o sistema a permanecer consistente e sem falhas, além de prevenir problemas que podem ocorrer no ambiente de produção.​
+* **Desenvolvimento**: Foi elaborado uma documentação que visa demonstrar e implementar casos de teste de integração para o projeto desenvolvido. Será apresentado como deve ser feito a configuração da ferramenta escolhida, para que o Analista de Testes possa de maneira fácil e rápida, configurar e implementar seus testes de integração. O principal objetivo do teste é identificar possíveis problemas que podem acontecer quando partes separadas do projeto se juntam. Isso ajuda o sistema a permanecer consistente e sem falhas, além de prevenir problemas que podem ocorrer no ambiente de produção.​
 
-  **Configuração do ambiente para realização dos testes de integração:** Para configurar o Cypress, o Analista de Testes deve acessar o repositório do front-end, em uma IDE de desenvolvimento, e inserir o comando “npm install cypress --save-dev”. Após executar o comando, o Cypress começará a ser instalado.
+  **Configuração do ambiente para realização dos testes de integração:** Para a ferramenta de testes de integração, o Analista de Testes deve acessar o repositório do front-end, em uma IDE de desenvolvimento, e inserir o comando “npm install cypress --save-dev”. Após executar o comando, a ferramenta começará a ser instalada.
 
 <p align = "center"><img src="https://github.com/Data-Team23/Tecsus/assets/102261954/384c09ac-682a-4779-aaac-6704614c38c0" width="450" height="300"></p>
 
-**Criar organização de pasta:** A organização de pasta já se encontra configurada, pois a ferramenta Cypress já faz este serviço. O arquivo que contém os testes de integração deve estar no caminho “cypress/e2e/1-getting-started”. O arquivo de testes de integração criado pelo Cypress se chama “todo.cy.js”, mas caso seja necessário pode-se criar o arquivo de testes com um outro nome, o recomendado seria “integrations_tests.cy.js”.
+**Criar organização de pasta:** A organização de pasta já se encontra configurada, pois a ferramenta de teste já faz este serviço. O arquivo que contém os testes de integração deve estar no caminho “cypress/e2e/1-getting-started”. O arquivo de testes de integração criado pela ferramenta se chama “todo.cy.js”, mas caso seja necessário pode-se criar o arquivo de testes com um outro nome, o recomendado seria “integrations_tests.cy.js”.
 
 **Execução dos Testes:** Para executar os testes localmente, é preciso abrir o terminal da IDE de preferência do Analista de Testes e inserir o comando “npx cypress run” para executar todos os arquivos de teste ou o comando “npx cypress run –spec cypress/e2e/1-getting-started/nome_do_arquivo.cy.js” para executar um arquivo de teste específico.
 
@@ -621,6 +621,8 @@ Os testes de integração são executados automaticamente no projeto quando o de
 **Caso de erro nos testes:** Caso a pipeline de testes apresentar erros na execução dos testes de integração, é função do Analista de Testes observar e reportar o problema. Em seguida, ele deve comunicar os envolvidos que realizaram a última atualização do sistema que possui a funcionalidade defeituosa. O(s) desenvolvedor(es) devem identificar a causa raiz do problema e atuarem para corrigir o problema. Após a correção da funcionalidade, o(s) desenvolvedor(es) devem subir a alteração no sistema. Os testes de integração são executados novamente. Caso o teste volte a falhar, é necessário executar todo o processo de depuração e correção do código novamente.
 
 <p align = "center"><img src = "https://github.com/Data-Team23/Tecsus/assets/102261954/dee24569-bb65-4bf6-bb00-c2200bd4a086" width="450" height="300"></p>
+
+**Ferramentas Utilizadas:** Cypress: É um framework de teste da linguagem JavaScript. Tem como função construir e executar testes fim a fim, se baseando na navegação do usuário no sistema.
 
 **Cenário de teste de integração - Transformar dados de base externa:** Este cenário testa o funcionamento da transformação de dados, oriundos de uma base de dados externa, em uma aplicação de gerenciamento de faturas e contratos de água e energia de concessionários.
 
