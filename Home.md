@@ -62,6 +62,7 @@ Não é o ideal, uma das premissas da documentação é a Facilidade de acesso. 
 
 ## Estrutura geral do documento
 
+
 ## Título da funcionalidade ou task do Devops desenvolvida
 <!-- ![Link do YouTrack]( ... ) -->
 #### Versão do software
