@@ -1,16 +1,49 @@
 # Planejamento
 
-Ao receber o documento da Tecsus para análise dos dados, precisamos verificar quais as colunas mais importantes para desenvolvermos as tabelas
-para o Banco de Dados, foi criado um DML inicial para as Contas de Água e de Luz.
+### Modelagem de Banco de Dados
+
+### **Sprint 1**
+
+[YouTrack](https://alan.youtrack.cloud/issue/XP-14/Modelagem-do-Banco-de-Dados)
+
+<details>
+
+* **Estudos**: Para a aplicação, utilizamos nossos conhecimentos passados nos semestres anteriores, para podermos entender e desenvolver o DML
+de acordo com os padrões que já conhecemos.
+
+* **Desenvolvimento**: Ao receber o documento da Tecsus para análise dos dados, precisamos verificar quais as colunas mais importantes para desenvolvermos as tabelas para o Banco de Dados, foi criado um DML inicial para as Contas de Água e de Luz.
 
 ![modelo_logico_tecsus](https://github.com/Data-Team23/Tecsus/assets/93294327/4e51b7ca-efd3-4a69-b18e-8aee41c439e7)
 
+* **Minhas Dificuldades**: Nosso maior desafio foi, pelos arquivos terem muitas colunas e muitas informações, decidir quais eram os itens mais importantes
+das tabelas, e defini-las com o cliente.
+
+* **Quantas pessoas foram necessárias para finalizar**: Duas, Murilo e Tobias.
+
+</details>
+
+
 ## Modelo Estrela
 
-Ao criarmos as tabelas iniciais, começamos a analisar um modelo de Data Warehouse para aplicarmos, decidimos usar o modelo Estrela, fizemos as
-junções no modelo e criamos as tabelas para o modelo, foi decidido um modelo estrela para cada tipo de conta.
+### **Sprint 2**
+
+[YouTrack](https://alan.youtrack.cloud/issue/XP-33/Modelagem-Estrela)
+
+<details>
+
+* **Estudos**: A Modelagem Estrela foi passada na disciplina de Projeto de Datawarehouse, então os estudos se basearam no que foi passado em aula.
+
+* **Desenvolvimento**:
+
+Ao criarmos as tabelas iniciais, começamos a analisar um modelo de Data Warehouse para aplicarmos, decidimos usar o modelo Estrela, fizemos as junções no modelo e criamos as tabelas para o modelo, foi decidido um modelo estrela para cada tipo de conta.
 
 ![modelo_esrt_tecsus](https://github.com/Data-Team23/Tecsus/assets/93294327/d267c152-6c22-4fe0-81ea-ea073f64a359)
+
+* **Minhas Dificuldades**: Entender a necessidade do cliente para chegar em um modelo mais adequado.
+
+* **Quantas pessoas foram necessárias para finalizar**: Duas, Murilo e Tobias.
+
+</details>
 
 
 ### Desenvolvimento dos Relatórios | Tecsus
