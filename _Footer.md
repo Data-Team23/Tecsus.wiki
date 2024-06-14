@@ -15,6 +15,7 @@
 
 <details>
     <summary><b>Descrição das telas</b></summary>
+<br>
     <ul>
         <details>
             <summary><b>Tela de Upload (Upload.vue):</b></summary> 
