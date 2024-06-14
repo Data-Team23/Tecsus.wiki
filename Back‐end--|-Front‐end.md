@@ -6,6 +6,7 @@ Essa página será dedicada à escrita da documentação da parte de desenvolvim
 
 <details>
     <summary><b>Estrutura das pastas</b></summary>
+<br>
     <ul>
         <li><b>assets:</b> Armazenar recursos estáticos, como imagens e arquivos de CSS.</li>
         <li><b>components:</b> Guardar componentes Vue.js reutilizáveis.</li>
