@@ -516,6 +516,7 @@ Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro
 
 ### Garantia da Qualidade de Software
 
+[YouTrack](https://alan.youtrack.cloud/issue/XP-47/Validacao-e-Implementacao-do-Teste-de-Qualidade-de-Software)
 
 <details>
 <summary>Detalhes</summary>
@@ -529,14 +530,17 @@ Referência Bibiliografica. [Continuous Integration from Martin Fowler](https://
 
 
 -----------
-**Métricas de Qualidade:** Foram definidas algumas métricas de Garantia de Qualidade de Software. São elas:
 
-__Cobertura de Código:__ No [Cenário de Teste unitário](https://github.com/Data-Team23/Tecsus/wiki/DevOps#cen%C3%A1rios-de-testes-unit%C3%A1rios) temos a possibilidade de cobrir o código através deste recurso de teste unitário, mais conhecido como o coverage. Trazendo as metricas em % do quanto o código está coberto.
+<h2>Métricas de Qualidade:</h2> Foram definidas algumas métricas de Garantia de Qualidade de Software. São elas:
 
-__Cobertura de Ramo (Branch):__ No [Cenário de Teste unitário](https://github.com/Data-Team23/Tecsus/wiki/DevOps#cen%C3%A1rios-de-testes-unit%C3%A1rios) , além do rastremento da branch que está conectado com o [Controle de Versionamento](https://github.com/Data-Team23/Tecsus/wiki/DevOps#controle-de-versionamento), está diretamente ligado com os requistos a serem cumpridos conforme definido no Backlog.
+__Cobertura de Código:__ No [Cenário de Teste unitário](https://github.com/Data-Team23/Tecsus/wiki/DevOps#cen%C3%A1rios-de-testes-unit%C3%A1rios) temos a possibilidade de cobrir o código através deste recurso de teste unitário, mais conhecido como o coverage. Trazendo as metricas em % do quanto o código está coberto no terminal, e possibilitando que o Desenvolvedor (Responsável) veja e ajuste possiveis partes do código. Além disso utilizamos a ferramenta do Sonar Cloud no momento em que é feito uma solicitação de pull request, e ele verifica a cobertura do código fonte, tanto do Backend quanto do Frontend. E no final nos trás um relatório com estas métricas e onde e como é possivel ajustar o erro.(Em caso de erro)
+
+__Linhas duplicadas__ Reduzir a duplicação no código não apenas melhora sua organização e compreensão, mas também promove a consistência e a manutenibilidade do software. Quando o código é duplicado, cada instância precisa ser atualizada separadamente sempre que uma alteração é necessária. Isso não só aumenta a probabilidade de erros, mas também torna o processo de desenvolvimento mais lento e propenso a inconsistências. Ao refatorar o código e eliminar duplicações, garantimos que as mudanças sejam aplicadas de forma consistente em todas as partes relevantes do código, reduzindo assim a chance de bugs e melhorando a eficiência do desenvolvimento.
 
 
------------
+__Segurança__ A métrica Hotspots de segurança revisados complementa o processo de revisão de código, destacando áreas críticas que podem conter vulnerabilidades de segurança. Por exemplo, se há código que manipula senhas de banco de dados ou lida com autenticação de usuários de forma inadequada, essa métrica pode chamar a atenção para esses pontos durante a revisão do pull request, permitindo que sejam corrigidos antes de serem incorporados ao código principal. Isso ajuda a garantir que o código seja desenvolvido de forma mais segura e protegida contra possíveis ataques.
+
+<h2> Plano de Garantia de Qualidade do Software </h2>
 
 
 Segue abaixo a descrição detalhada da implementação da Garantia da Qualidade de Software.
