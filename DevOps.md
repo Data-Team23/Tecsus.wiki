@@ -518,6 +518,8 @@ Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro
 
 [YouTrack](https://alan.youtrack.cloud/issue/XP-47/Validacao-e-Implementacao-do-Teste-de-Qualidade-de-Software)
 
+### Sprint 4
+
 <details>
 <summary>Detalhes</summary>
 
