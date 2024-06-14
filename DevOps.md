@@ -521,7 +521,7 @@ Estabeleça um processo de revisão de código rigoroso onde pelo menos um outro
 #### Sprint 4
 
 <details>
-<summary>Detalhes</summary>
+<summary>Saiba mais</summary>
 
 
 * **Estudos**: Para a aplicação estudamos os conceitos de Garantia de Qualidade de Software, e buscando o plano como aplicar em nosso projeto, em paralelo utilizamos como base o artigo sobre Continuous Integration do Martin Fowler.<br>
