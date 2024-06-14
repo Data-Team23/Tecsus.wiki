@@ -587,6 +587,69 @@ __Quantas pessoas foram necessárias para finalizar:__ Apenas uma.
 
 </details>
 
+----------------
 
+### Teste de Integração
+[YouTrack](https://alan.youtrack.cloud/issues?preview=XP-51)
+#### Sprint 4
 
+<details>
+<summary>Saiba mais</summary>
+
+* **Estudos**: Para implementação dos testes de integração, foi necessário estudar como funciona os testes automatizados utilizando a ferramenta Cypress e como deveria ser criado o fluxo dos testes com base na demanda do projeto e a organização da equipe. Referências utilizadas: [Site de apoio - Teste de Integração](https://www.objective.com.br/insights/teste-de-integracao/).
+
+* **Desenvolvimento**: Foi elaborado uma documentação que visa demonstrar e implementar casos de teste de integração para o projeto desenvolvido. Será apresentado como deve ser feito a configuração da ferramenta escolhida, para que o Analista de Testes possa de maneira fácil e rápido configurar e implementar seus testes de integração. O principal objetivo do teste é identificar possíveis problemas que podem acontecer quando partes separadas do projeto se juntam. Isso ajuda o sistema a permanecer consistente e sem falhas, além de prevenir problemas que podem ocorrer no ambiente de produção.​
+
+  **Configuração do ambiente para realização dos testes de integração:** Para configurar o Cypress, o Analista de Testes deve acessar o repositório do front-end, em uma IDE de desenvolvimento, e inserir o comando “npm install cypress --save-dev”. Após executar o comando, o Cypress começará a ser instalado.
+
+<p align = "center"><img src="https://github.com/Data-Team23/Tecsus/assets/102261954/384c09ac-682a-4779-aaac-6704614c38c0" width="450" height="300"></p>
+
+**Criar organização de pasta:** A organização de pasta já se encontra configurada, pois a ferramenta Cypress já faz este serviço. O arquivo que contém os testes de integração deve estar no caminho “cypress/e2e/1-getting-started”. O arquivo de testes de integração criado pelo Cypress se chama “todo.cy.js”, mas caso seja necessário pode-se criar o arquivo de testes com um outro nome, o recomendado seria “integrations_tests.cy.js”.
+
+**Execução dos Testes:** Para executar os testes localmente, é preciso abrir o terminal da IDE de preferência do Analista de Testes e inserir o comando “npx cypress run” para executar todos os arquivos de teste ou o comando “npx cypress run –spec cypress/e2e/1-getting-started/nome_do_arquivo.cy.js” para executar um arquivo de teste específico.
+
+<p align = "center"><img src = "https://github.com/Data-Team23/Tecsus/assets/102261954/4517b4f5-a31a-4bf1-9812-60056f1ee182" width="450" height="300")</p>
+
+Os testes de integração são executados automaticamente no projeto quando o desenvolvedor abre um pull request para a ramificação “dev”.
+
+**Caso de erro nos testes:** Caso a pipeline de testes apresentar erros na execução dos testes de integração, é função do Analista de Testes observar e reportar o problema. Em seguida, ele deve comunicar os envolvidos que realizaram a última atualização do sistema que possui a funcionalidade defeituosa. O(s) desenvolvedor(es) devem identificar a causa raiz do problema e atuarem para corrigir o problema. Após a correção da funcionalidade, o(s) desenvolvedor(es) devem subir a alteração no sistema. Os testes de integração são executados novamente. Caso o teste volte a falhar, é necessário executar todo o processo de depuração e correção do código novamente.
+
+<p align = "center"><img src = "https://github.com/Data-Team23/Tecsus/assets/102261954/dee24569-bb65-4bf6-bb00-c2200bd4a086" width="450" height="300"></p>
+
+**Cenário de teste de integração - Transformar dados de base externa:** Este cenário testa o funcionamento da transformação de dados, oriundos de uma base de dados externa, em uma aplicação de gerenciamento de faturas e contratos de água e energia de concessionários.
+
+Condições Iniciais:
+1.	O usuário está com a aplicação desenvolvida aberta em um navegador;
+2.	O usuário está na página de Importar Dados;
+
+Ações do Usuário:
+1.	O usuário seleciona o combobox em relação ao tipo de conta (água e energia);
+2.	O usuário seleciona o combobox em relação ao tipo de documento (contrato e fatura);
+3.	O usuário seleciona o botão “Escolher arquivo”;
+4.	O usuário seleciona um arquivo (formato csv);
+5.	O usuário seleciona o botão de salvamento.
+
+Resultados Esperados:
+1.	A aplicação apresenta uma tabela com os dados tratados do arquivo que foi passado;
+2.	A aplicação apresenta uma mensagem de confirmação dos dados passados;
+3.	O banco de dados da aplicação recebe os dados que foram tratados.
+
+Cenários Alternativos:
+
+•	Se os campos tipo de conta e tipo de documento estiverem preenchidos, não haver um arquivo selecionado e o usuário selecionar o botão “Salvar”, a aplicação deve retornar uma mensagem esclarecendo que é preciso selecionar um arquivo.
+
+•	Se o campo tipo de conta e o arquivo estiverem preenchidos, mas o campo tipo de documento não, a aplicação deve retornar uma mensagem esclarecendo que é preciso preencher o campo tipo de documento.
+
+•	Se o campo tipo de documento e o arquivo da base de dados estiverem preenchidos, mas o campo tipo de conta não, a aplicação deve retornar uma mensagem esclarecendo que é preciso preencher o campo tipo de conta. 
+
+Critério de Aceitação:
+
+•	Ao preencher todas as informações na tela de Importar Dados e ter pressionado o botão Salvar, a aplicação deve salvar os dados tratados dentro do banco de dados;
+
+•	Ao selecionar um arquivo, a aplicação deve mostrar uma tabela ao usuário, com os dados tratados.
+ 
+
+* **Minha maior dificuldade**: A maior dificuldade foi montar um fluxo de teste que melhor se adaptasse a equipe de desenvolvimento. 
+* **Quantas pessoas foram necessárias para finalizar**: Apenas uma.
+</details>
 
