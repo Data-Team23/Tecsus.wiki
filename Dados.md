@@ -15,7 +15,7 @@ junções no modelo e criamos as tabelas para o modelo, foi decidido um modelo e
 
 ### Desenvolvimento dos Relatórios | Tecsus
 
-**Sprint 2**
+### **Sprint 2**
 
 [YouTrack](https://alan.youtrack.cloud/issue/XP-34/Versionamento-dos-Dashboards)
 
