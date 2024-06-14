@@ -12,7 +12,10 @@ junções no modelo e criamos as tabelas para o modelo, foi decidido um modelo e
 
 ![modelo_esrt_tecsus](https://github.com/Data-Team23/Tecsus/assets/93294327/d267c152-6c22-4fe0-81ea-ea073f64a359)
 
-### Sprint 2
+
+### Desenvolvimento dos Relatórios | Tecsus
+
+**Sprint 2**
 
 [YouTrack](https://alan.youtrack.cloud/issue/XP-34/Versionamento-dos-Dashboards)
 
@@ -75,3 +78,4 @@ __Minhas dificuldades :__ As minhas maiores dificuldades foram o alinhamento da 
 __Quantas pessoas foram necessárias para finalizar:__ Duas pessoas.
 
 </details>
+
