@@ -1,5 +1,3 @@
-# Orientação
-
 # Planejamento
 
 Ao receber o documento da Tecsus para análise dos dados, precisamos verificar quais as colunas mais importantes para desenvolvermos as tabelas
