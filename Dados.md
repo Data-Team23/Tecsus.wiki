@@ -11,3 +11,63 @@ Ao criarmos as tabelas iniciais, começamos a analisar um modelo de Data Warehou
 junções no modelo e criamos as tabelas para o modelo, foi decidido um modelo estrela para cada tipo de conta.
 
 ![modelo_esrt_tecsus](https://github.com/Data-Team23/Tecsus/assets/93294327/d267c152-6c22-4fe0-81ea-ea073f64a359)
+
+
+### Sprint 2
+
+
+<details>
+<summary>Detalhes</summary>
+
+
+* **Estudos**: Para a aplicação, utilizamos o conhecimento adquirido nas aulas da professora Juliana sobre Projeto de Data Warehouse. Implementamos e aplicamos os conceitos do modelo estrela, que impactam diretamente na modelagem da fonte de dados do Dashboard. Além disso, realizamos uma análise junto ao cliente para entender as necessidades específicas das visões que atenderiam aos seus requisitos.
+
+
+* **Desenvolvimento**: 
+
+### Documentação | Dashboard Power BI
+
+### Objetivo
+O objetivo do Dashboard é fornecer insights sobre as contas de Água e Energia para o cliente (Tecsus), permitindo que tenham visibilidade de seus contratos e faturas. Isso possibilita tomadas de decisões mais assertivas, baseadas nos dados disponíveis.
+
+### Fonte de Dados
+As principais fontes de dados são baseadas nas quatro planilhas fornecidas pelo cliente, que já estão armazenadas em nosso banco de dados.
+
+### Visões
+
+### Relatório de Água
+#### Especificações
+- **BigNumbers:** Apresenta os principais números do relatório logo no painel superior, incluindo dados como Consumo de Água em m³, Consumo de Esgoto em m³, Faturamento de Água, Faturamento de Esgoto, entre outros.
+
+#### Gráficos
+- **Gráfico de barras comparativo:** Compara o consumo em m³ de água versus esgoto mês a mês.
+- **Gráfico de linhas:** Mostra a média do consumo em m³ de água versus esgoto mês a mês.
+- **Gráfico de barras:** Exibe o faturamento mensal das faturas de água mês a mês.
+- **Gráfico de área:** Apresenta a média do faturamento mensal das faturas de água mês a mês.
+
+#### Filtros
+Os filtros facilitam caso o usuário queira visualizar uma informação específica. Todos os gráficos contêm ToolTips, possibilitando um drill-down nos dados relacionados.
+
+---
+
+### Relatório de Energia
+#### Especificações
+- **BigNumbers:** Apresenta os principais números do relatório no painel superior, incluindo dados como Demanda em KW e Faturamento em Reais.
+
+#### Gráficos
+- **Gráfico de barras comparativo:** Exibe o consumo em KW mês a mês.
+- **Gráfico de barras:** Mostra o faturamento mensal das faturas de energia mês a mês.
+- **Gráfico de área:** Apresenta a média do consumo em KW mês a mês.
+- **Gráfico de área:** Exibe a média do faturamento.
+
+#### Filtros
+Os filtros facilitam caso o usuário queira visualizar uma informação específica. Todos os gráficos contêm ToolTips, possibilitando um drill-down nos dados relacionados.
+
+
+-------
+
+__Minhas dificuldades :__ As minhas maiores dificuldades foram o alinhamento da fonte de dados que recebemos do cliente e como iria ser aplicado essa visão no Dashboard.
+
+__Quantas pessoas foram necessárias para finalizar:__ Duas pessoas.
+
+</details>
