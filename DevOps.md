@@ -661,3 +661,76 @@ Critério de Aceitação:
 * **Quantas pessoas foram necessárias para finalizar**: Apenas uma.
 </details>
 
+
+
+
+### Deploy
+[YouTrack](https://alan.youtrack.cloud/issue/XP-48/Implementacao-do-Processo-de-Deploy-Automatizado)
+#### Sprint 4
+
+<details>
+<summary>Saiba mais</summary>
+
+* **Estudos**: Para realizar o deploy e sua implementação foi necessario estudar o funcionamento do docker, do git actions e da AWS. Foi necessario entender e demonstrar a melhor maneira de manter o sistema estavél. Referências utilizadas: [Site de apoio - Git actions](https://github.com/actions/checkout), [Site de Apoio - Deploy](https://martinfowler.com/articles/continuousIntegration.html#AutomateDeployment)
+
+
+* **Desenvolvimento**: Foi elaborado uma documentação que visa demonstrar e implementar o deploy para o projeto desenvolvido. Será apresentado como deve ser feito a configuração da ferramenta escolhida, para que o desenvolvedor possa de maneira fácil e rápido configurar e implementar o deploy. O principal objetivo do deploy é manter o sistema online e disponível a todos e mantem a facilidade de atualização.
+
+  **Configuração do ambiente para implementação do deploy:** Para começar se deve criar um arquivo .ymal, dentro da pasta .github. Assim começa as definições de versões, após isso a criação e postagem da imagem dentro do docker hub e seria o deploy que insere a imagem dentro de uma vm online.
+
+```
+name: Deploy Tecsus
+
+on:
+  pull_request:
+    branches:
+      - xp-48-Deploy
+    types:
+      - closed
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v2
+        with:
+          python-version: 3.9
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v2
+        with:
+            username: ${{ secrets.DOCKER_USERNAME }}
+            password: ${{ secrets.DOCKER_PASSWORD }}
+      
+      - name: Build Docker Image
+        run: docker build -t datateam23/tecsus-backend .
+        working-directory: tecsus
+
+      - name: Push Docker Image
+        run: docker push datateam23/tecsus-backend
+        working-directory: tecsus
+       
+       
+  deploy:
+          needs: build
+          runs-on: self-hosted
+          steps:
+              - name: Pull image from docker hub
+                run: sudo docker pull datateam23/tecsus-backend:latest
+              - name: Run docker container
+                run: sudo docker run -d -p 8080:8080 -e DATABASE_USERNAME=${{secrets.DATABASE_USER}} -e DATABASE_PASSWORD='${{secrets.DATABASE_PASSWORD}}' -e DATABASE_URL=${{secrets.DATABASE_URL}} --name tecsus-backend  datateam23/tecsus-backend
+```
+
+**Execução do pull:** O deploy é executado de forma automatica para dar inicio a esse deploy é necessario realizar o pull request da branch dev para a main, assim o git action de forma automatica realiza o build e após o deploy.
+
+<p align = "center"><img src = "https://alan.youtrack.cloud/api/files/464-5?sign=MTcxODU4MjQwMDAwMHwxLTN8NDY0LTV8c2sxMG95ZUV2VVYtVG1tVW03d0hMZVByWTNCNEh4bTlYcjNEaG5GWXRuQQ0K&updated=1718329921233")</p>
+
+* **Minha maior dificuldade**: A maior dificuldade foi compreender o funcionamento do docker e dos comandos do git action.
+* **Quantas pessoas foram necessárias para finalizar**: Apenas uma.
+</details>
+
