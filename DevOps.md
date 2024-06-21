@@ -661,7 +661,63 @@ Critério de Aceitação:
 * **Quantas pessoas foram necessárias para finalizar**: Apenas uma.
 </details>
 
+---
 
+### Banco de Dados
+[YouTrack](https://alan.youtrack.cloud/issue/XP-49/Deploy-do-Banco)
+#### Sprint 4
+
+<details>
+
+* **Estudos**: Para realizar a implementação de Banco de dados foi necessário estudar controle de versionamento com banco de dados, migrations do django e versionamento de cargas. Referências Utilizadas: [Django Migrations](https://docs.djangoproject.com/en/5.0/topics/migrations/)
+
+* **Desenvolvimento**: A seguir será documentado o processo de versionamento do banco de dados, e o passo a passo de como executar as ferramentas necessárias para sua utilização.
+
+    **Versionamento do Banco**
+
+    * O banco de dados deverá seguir as seguintes regras:
+      
+      * O banco deve seguir a versão do sistema: todo o release da aplicação terá também uma versão salva da última versão do banco, e nisso será criado uma nova pasta com todas as mudanças feitas
+     
+      * Alteração, criação e delação de tabelas, colunas: toda a alteração só pode ser feita através de uma requisição do cliente, ou caso a equipe de banco estude um caso em que seja necessário a mudança na estrutura, estas alterações gerarão um log, que servirá de controle de versão das tabelas.
+
+**O que é necessário para rodar as cargas no Banco?**
+
+Para carregar as cargas, é necessário saber a versão atual do banco de dados, que é descrito através de pastas de versionamento (Ex: v1, v2, v30), e executar o seguinte comando no docker:
+```
+[Diretorio de script '/data/' montado dentro da imagem, com as devidas cargas executadas;
+Comando para entrar no bash do docker:]
+docker exec -it tecsus-db-1 bash // Imagem do postgres
+docker exec -it tecsus-web-1 bash // Imagem web Django 
+
+[Comando para carregar cargas dentro da imagem tecsus-db-1:]
+psql -U tecsus -d tecsus -f /docker-entrypoint-initdb.d/v1/initial_load.sql
+
+```
+Ao incluir as cargas no sistema, podemos verificar se elas realmente foram inclusas com o comando:
+
+```
+
+Processo para escrever cargas:
+Pegar modelo models do django
+docker exec -it tecsus-db-1 bash // Imagem do postgres
+psql -U tecsus -d tecsus
+
+select * from tabela;
+
+```
+Dessa forma, você consegue consultar o que foi inserido no sistema.
+
+As cargas serão definidas para serem testadas no momento do deploy para a main.
+
+* **Responsáveis pelo desenvolvimento**: Desenvolvedores de Banco de Dados, DBA.
+
+* **Minha maior dificuldade**: Foi muito difícil achar documentações e entender como funcionava o controle de versionamento do Banco de Dados.
+* **Quantas Pessoas foram necessárias para finalizar**: Apenas uma.
+
+</details>
+
+---
 
 
 ### Deploy
